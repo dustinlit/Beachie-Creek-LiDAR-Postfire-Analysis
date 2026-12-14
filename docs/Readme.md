@@ -3,7 +3,7 @@
 ![Status: In Progress](https://img.shields.io/badge/Status-In%20Progress-yellow)
 [![View Report](https://img.shields.io/badge/View-Full%20Report-blue?style=for-the-badge&logo=github)](https://dustinlit.github.io/Beachie-Creek-LiDAR-Postfire-Analysis/)
 [![Repository](https://img.shields.io/badge/GitHub-Repo-black?style=for-the-badge&logo=github)](https://github.com/dustinlit/Beachie-Creek-LiDAR-Postfire-Analysis)
-
+[![Main Portfolio](https://img.shields.io/badge/Main-Portfolio-orange?style=for-the-badge&logo=github)](https://github.com/dustinlit)
 
 **Author:** Dustin Littlefield  
 **Portfolio:** https://github.com/dustinlit  
